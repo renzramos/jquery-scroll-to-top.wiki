@@ -1,7 +1,7 @@
 Welcome to the jquery-scroll-to-top wiki!
 
 <pre>
-<div id="scroll-to-top">&#x21E7;</div>
+&lt;div id="scroll-to-top"&gt;&amp;#x21E7;&lt;/div&gt;
 </pre>
 
 <pre>
